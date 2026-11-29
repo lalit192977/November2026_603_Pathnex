@@ -1,0 +1,3 @@
+2 hours of gcp learning
+2 hours of jenkins learning
+2 hours of Kubernetes learning
